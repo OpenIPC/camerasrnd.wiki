@@ -5,6 +5,8 @@ _This is a community wiki. Feel free to contribute something valuable!_
 
 * [[Installation]] how to make OpenIpc running on certain HW
 
+* [[Upgrade]] how to make system or package upgrade
+
 * [[FAQ]] answers to some frequent questions
 
 * [[Minihttp]] configuration of the main audio/video streamer of the OpenIpc based system
