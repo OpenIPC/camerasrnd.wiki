@@ -1,4 +1,4 @@
-# Welcome to the OpenIpc wiki!
+# Welcome to the OpenIPC wiki!
 
 _This is a community wiki. Feel free to contribute something valuable!_
  
