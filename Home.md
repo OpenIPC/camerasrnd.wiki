@@ -7,6 +7,8 @@ _This is a community wiki. Feel free to contribute something valuable!_
 
 * [[FAQ]] answers to some frequent questions
 
+* [[Minihttp]] configuration of the main audio/video streamer of the OpenIpc based system
+
 * [[Tools]] tools related to OpenIPC project
 
 * [[Security]] good security practices 
