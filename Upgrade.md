@@ -5,6 +5,8 @@ Currently full automatic system upgrade like [sysupgrade](https://github.com/ope
 
 ### Partial manual update
 
+**NB!** _Partial upgrade of U-boot and kernel are recommended only in special cases and should be done with caution._
+
 #### Update u-boot
 
 `flashcp -v openwrt-hi35xx-XXXXX-u-boot.bin boot`
