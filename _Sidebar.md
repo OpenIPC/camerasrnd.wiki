@@ -1,26 +1,13 @@
-# Welcome to the OpenIPC wiki!
+# OpenIPC wiki!
 
-_This is a community wiki. Feel free to contribute something valuable!_
- 
-
-* [[Installation]] ➤ how to make OpenIPC running on certain HW
-
-* [[Upgrade]] ➤ how to make system or package upgrade
-
-* [[FAQ]] ➤ answers to some frequent questions
-
-* [[MiniHttp]] ➤ main audio/video streamer of the OpenIPC based system
-
-* [[Network]] ➤ network related descriptions
-
-* [[Tools]] ➤ tools related to OpenIPC project
-
-* [[Security]] ➤ good security practices
-
-* [[DVR]] ➤ Integration examples with Digital Video Recording systems 
-
-* [[Monitoring]] ➤ tips and trick on monitoring OpenIPC system
-
-* [[Development]] ➤ some general information on the dev topic
-
-* [[Contacts | Official information ]] ➤ our information resources 
+* [[Installation]]
+* [[Upgrade]]
+* [[FAQ]]
+* [[MiniHttp]]
+* [[Network]]
+* [[Tools]]
+* [[Security]]
+* [[DVR]]
+* [[Monitoring]]
+* [[Development]]
+* [[Contacts | Official information ]]
