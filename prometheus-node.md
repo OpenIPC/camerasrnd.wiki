@@ -1,0 +1,14 @@
+## Prometheus node configuration
+
+[Prometheus](https://prometheus.io/) is an open-source systems monitoring and alerting toolkit.
+
+OpenIPC has prometheus node exporter as a package. The result output can be viewed here:
+
+http://192.168.1.10:9100/metrics
+
+You can configure the node here
+
+`/etc/config/prometheus-node-exporter-lua`
+
+Meta package location:
+https://github.com/openwrt/packages/tree/master/utils/prometheus-node-exporter-lua
