@@ -18,3 +18,5 @@ _This is a community wiki. Feel free to contribute something valuable!_
 * [[Monitoring]] tips and trick on monitoring OpenIPC system
 
 * [[Development]] some general information on the dev topic
+
+* [[Contacts | Official information ]] our information resources 
