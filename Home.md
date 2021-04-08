@@ -9,11 +9,15 @@ _This is a community wiki. Feel free to contribute something valuable!_
 
 * [[FAQ]] ➤ answers to some frequent questions
 
-* [[MiniHttp]] ➤ configuration of the main audio/video streamer of the OpenIPC based system
+* [[MiniHttp]] ➤ main audio/video streamer of the OpenIPC based system
+
+* [[Network]] ➤ network related descriptions
 
 * [[Tools]] ➤ tools related to OpenIPC project
 
-* [[Security]] ➤ good security practices 
+* [[Security]] ➤ good security practices
+
+* [[DVR]] ➤ Integration examples with Digital Video Recording systems 
 
 * [[Monitoring]] ➤ tips and trick on monitoring OpenIPC system
 
