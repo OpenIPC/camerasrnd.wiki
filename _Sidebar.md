@@ -1,4 +1,4 @@
-# OpenIPC wiki!
+# OpenIPC wiki menu
 
 * [[Installation]]
 * [[Upgrade]]
