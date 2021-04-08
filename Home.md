@@ -20,6 +20,7 @@ _This is a community wiki. Feel free to contribute something valuable!_
 * [[DVR]] ➤ Integration examples with Digital Video Recording systems 
 
 * [[Monitoring]] ➤ tips and trick on monitoring OpenIPC system
+
   * [[I2C bus]]
 
 * [[Development]] ➤ some general information on the dev topic
