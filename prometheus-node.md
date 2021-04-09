@@ -10,5 +10,6 @@ You can configure the node here
 
 `/etc/config/prometheus-node-exporter-lua`
 
-Meta package location:
-https://github.com/openwrt/packages/tree/master/utils/prometheus-node-exporter-lua
+#### Meta package
+
+https://github.com/ZigFisher/Glutinium/tree/master/prometheus-node-exporter-lua
