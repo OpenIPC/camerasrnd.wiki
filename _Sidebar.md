@@ -1,7 +1,7 @@
 # OpenIPC wiki menu
 
 * [[Installation]]
-  * [[Hi3516Ev300+IMX323]]
+  * [[Hi3516Ev300+IMX335]]
 * [[Upgrade]]
 * [[FAQ]]
 * [[MiniHttp]]
