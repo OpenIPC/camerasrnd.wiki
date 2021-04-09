@@ -25,4 +25,6 @@ _This is a community wiki. Feel free to contribute something valuable!_
 
 * [[Development]] ➤ some general information on the dev topic
 
+* [Bug reports & feature requests](https://github.com/OpenIPC/chaos_calmer/issues)
+
 * [[Contacts | Official information ]] ➤ our information resources 
