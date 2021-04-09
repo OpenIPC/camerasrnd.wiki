@@ -6,6 +6,10 @@ OpenIPC has prometheus node exporter as a package. The result output can be view
 
 http://192.168.1.10:9100/metrics
 
+Or visualized if you install [proemetheus server and graphana](https://prometheus.io/docs/visualization/grafana/):
+
+[[images/preometheus_node_graphana_example.jpg]]
+
 You can configure the node here
 
 `/etc/config/prometheus-node-exporter-lua`
