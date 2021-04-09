@@ -11,7 +11,9 @@ _This is a community wiki. Feel free to contribute something valuable!_
 
 * [[MiniHttp]] ➤ main audio/video streamer of the OpenIPC based system
 
-* [[Network]] ➤ network related descriptions
+* [[Network]] ➤ network configuration
+
+* [[Streaming]] ➤ various howtows about live streaming
 
 * [[Tools]] ➤ tools related to OpenIPC project
 
