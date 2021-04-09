@@ -1,9 +1,7 @@
 # Network related stuff
 
-[[Vlan and bridges]]
+Common network configuration can be done in Luci GUI: 
 
-[[vtun]] Simple L2/L3 VPN with traffic shaping and compression
+http://192.168.1.10
 
 [[3G_modems]] USB modems support in hilink and ppp modes
-
-[[µVPN]] tunnel service
