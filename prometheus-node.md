@@ -2,7 +2,7 @@
 
 [Prometheus](https://prometheus.io/) is an open-source systems monitoring and alerting toolkit.
 
-OpenIPC has prometheus node exporter as a package. The result output can be viewed here:
+OpenIPC has prometheus node exporter as a package. The result output can be viewed as a plaintext:
 
 http://192.168.1.10:9100/metrics
 
