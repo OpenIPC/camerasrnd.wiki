@@ -13,6 +13,8 @@ _This is a community wiki. Feel free to contribute something valuable!_
 
 * [[Network]] ➤ network configuration
 
+* [[Hardware]] ➤ hardware related recommendations
+
 * [[Streaming]] ➤ various howtows about live streaming
 
 * [[Tools]] ➤ tools related to OpenIPC project
