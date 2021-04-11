@@ -13,7 +13,9 @@ Follow up [Delivering Content via HLS](https://developers.google.com/youtube/v3/
 - In table below click on 'insert' use case
 
 - Fill on right side on the page:
-  - in 'cdn' object change "frameRate" from "60fps" to "variable", "resolution" from "1080p" to "variable" and "ingestionType" from "rtmp" to "hls":
+  - in 'cdn' object change "frameRate" from "60fps" to "variable", 
+  - "resolution" from "1080p" to "variable" 
+  - and "ingestionType" from "rtmp" to "hls":
 
 ```
     "cdn": {
@@ -48,6 +50,15 @@ Follow up [Delivering Content via HLS](https://developers.google.com/youtube/v3/
   - 'scheduledEndTime' like '2020-04-21T01:00:00.000Z' (scheduled end time should be after the scheduled start time)
 
   - also press blue plus button inside "snippet" block and add "channelId" with given from stream step value
+
+```
+  "snippet": {`
+    `"title": "My Hometown Camera",`
+    `"scheduledStartTime": "2021-04-12T00:00:00.000Z",`
+    `"scheduledEndTime": "2021-04-13T00:00:00.000Z",`
+    `"channelId": "MCpZqkqqEZw806aGGHUdepIl"`
+  `},
+```
 
   - in Credentials section make sure you've selected 'Google OAuth 2.0' and 'https://www.googleapis.com/auth/youtube' scope (use 'Show scopes') and deselect 'API Key' option, then press 'Execute' button below
 
