@@ -1,15 +1,14 @@
 # OpenIPC wiki menu
 
 * [[Installation]]
-  * [[Hi3516Ev300+IMX335]]
 * [[Upgrade]]
 * [[FAQ]]
-* [[MiniHttp]]
 * [[Network]]
+* [[Hardware]]
+* [[Streaming]]
 * [[Tools]]
 * [[Security]]
 * [[DVR]]
 * [[Monitoring]]
-  * [[I2C bus]]
 * [[Development]]
-* [[Contacts | Official information ]]
+* [[Contacts]]
