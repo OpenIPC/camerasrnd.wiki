@@ -11,4 +11,4 @@
 * [[DVR]]
 * [[Monitoring]]
 * [[Development]]
-* [[Contacts]]
+* [[Contacts |Official information]]
