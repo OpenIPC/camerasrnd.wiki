@@ -11,4 +11,5 @@
 * [[DVR]]
 * [[Monitoring]]
 * [[Development]]
+* [Bug Reports](https://github.com/OpenIPC/chaos_calmer/issues)
 * [[Contacts |Official information]]
