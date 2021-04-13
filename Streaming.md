@@ -2,4 +2,6 @@
 
 * [[MiniHttp]] ➤ main audio/video streamer of the OpenIPC based system
 
-[[YouTube Sreaming]]
+* [[Мajestic]] ➤ new (in development)  audio/video streamer of the OpenIPC based system
+
+* [[YouTube Sreaming]]
