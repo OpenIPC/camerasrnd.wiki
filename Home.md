@@ -9,8 +9,6 @@ _This is a community wiki. Feel free to contribute something valuable!_
 
 * [[FAQ]] ➤ answers to some frequent questions
 
-* [[MiniHttp]] ➤ main audio/video streamer of the OpenIPC based system
-
 * [[Network]] ➤ network configuration
 
 * [[Hardware]] ➤ hardware related recommendations
