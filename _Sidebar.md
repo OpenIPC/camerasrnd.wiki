@@ -1,6 +1,6 @@
 ![OpenIPC logo](https://openipc.org/img/logo_openipc.png "OpenIPC logo")
 
-# OpenIPC wiki menu
+# Navigation menu
 
 * [[Installation]]
 * [[Upgrade]]
