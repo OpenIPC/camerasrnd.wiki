@@ -16,7 +16,23 @@ There are two modes available: "old one", H264 over RTMP an a "new one", H265 ov
 
 Both methods were not tested in production and still in development mode. See following links for details:
 
-[H264 over RTMP](https://gist.github.com/widgetii/43188b185f2c2180b994e89c74741fe2)
+### H264 over RTMP
+
+Navigate to the compiled package [H264 over RTMP](https://github.com/ZigFisher/Glutinium/tree/master/hi35xx-ffmpeg/files)
+
+Copy file **silence.aac** to /usr/lib/
+
+and file **ffmpeg** to /usr/sbin/
+
+Also set execution permission:
+
+`chmod +x /usr/sbin/ffmpeg`
+
+Run ffmpeg with the following parameters:
+
+ffmpeg -stream_loop -1 -i /usr/lib/silence.aac -rtsp_transport udp -thread_queue_size 64 -i rtsp://127.0.0.1:554/stream=0 -c
+:v copy -c:a copy -f flv rtmp://a.rtmp.youtube.com/live2/<your key>
+
 
 [H265 over HLS](https://gist.github.com/widgetii/ec275524dd621cd55774c952bee4c622)
 
