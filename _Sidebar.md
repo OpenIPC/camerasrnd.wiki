@@ -12,6 +12,7 @@
 * [[Security]]
 * [[DVR]]
 * [[Monitoring]]
+  * [[I2C-bus]]
 * [[Development]]
 * [Bug Reports](https://github.com/OpenIPC/chaos_calmer/issues)
 * [[Contacts |Official information]]
