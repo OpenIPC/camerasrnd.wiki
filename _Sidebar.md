@@ -15,6 +15,7 @@
 * [[Security]]
 * [[DVR]]
 * [[Monitoring]]
+  * [[prometheus-node]]
   * [[I2C-bus]]
 * [[Development]]
 * [Bug Reports](https://github.com/OpenIPC/chaos_calmer/issues)
