@@ -8,6 +8,6 @@ No. Currently only HiSilicon HI35xx SoC are supported. But theoretically it is p
 
 No. Currently it is not possible, though we are working on this.
 
-* What the difference betwee
+* What the difference between OpenIPC based on BuildRoot and based on OpenWRT?
 
 Buildroot is faster for initial development for new platforms as it is minimalistic and has no dependencies. OpenWRT is convenient for users as a final product, but there are a lot of complexities, dependencies, and there is no point in developing without a community.
