@@ -6,6 +6,7 @@
 * [[Upgrade]]
 * [[FAQ]]
 * [[Network]]
+* [[GUI]]
 * [[Hardware]]
 * [[Streaming]]
   * [[Мajestic]]
