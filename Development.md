@@ -5,3 +5,7 @@
 ##### [[Majestic Log]] comments
 
 ##### [[DevTools]]
+
+#### Groups in Telegram related to development:
+
+[Majestic Test Group](https://t.me/joinchat/YgHc5Bg4NOoxOTdi)
